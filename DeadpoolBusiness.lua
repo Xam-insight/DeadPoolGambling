@@ -1252,7 +1252,7 @@ function isInstanceAtLevel(level)
 			local minLevel, maxLevel, recLevel, minRecLevel, maxRecLevel
 			if lfgDungeonID then
 				_, _, _, minLevel, maxLevel, recLevel, minRecLevel, maxRecLevel = GetLFGDungeonInfo(lfgDungeonID)
-			elseif instanceID and dpInstanceIDList[instanceID] then
+			elseif WOW_PROJECT_ID == WOW_PROJECT_MAINLINE and instanceID and dpInstanceIDList[instanceID] then
 				maxRecLevel = dpInstanceIDList[instanceID]
 			end
 			if maxRecLevel and level <= maxRecLevel then
