@@ -72,6 +72,13 @@ function Deadpool:OnInitialize()
 	end)
 end
 
+if not WhoFrameColumn_SetWidth then
+	function WhoFrameColumn_SetWidth(frame, width)
+		frame:SetWidth(width);
+		_G[frame:GetName().."Middle"]:SetWidth(width - 9);
+	end
+end
+
 function Deadpool:OnEnable()
 	-- Called when the addon is enabled
 	--Deadpool:Print("Activated")

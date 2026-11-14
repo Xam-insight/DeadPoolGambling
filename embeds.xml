@@ -977,10 +977,16 @@
 				</Texture>
 			</Layer>
 			<Layer level="ARTWORK">
-				<Texture parentKey="Cover" atlas="groupfinder-button-cover" useAtlasSize="true">
+				<Texture parentKey="Cover" file="Interface\LfgFrame\GroupFinder">
+					<Size x="300" y="46"/>
 					<Anchors>
 						<Anchor point="CENTER"/>
 					</Anchors>
+					<TexCoords
+						left="0.00048828125"
+						right="0.14697265625"
+						top="0.3310546875"
+						bottom="0.3759765625"/>
 				</Texture>
 			</Layer>
 			<Layer level="OVERLAY">
