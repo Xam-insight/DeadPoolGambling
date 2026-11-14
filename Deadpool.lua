@@ -1960,8 +1960,8 @@ function Deadpool:MerchantFrameUpdate()
 				
 				local itemName, itemTexture, itemSellPrice, _, _, _, isBound = GetBuybackItemInfo(buybackIndex)
 				local itemLink = GetBuybackItemLink(buybackIndex)
-				local _, _, itemRarity = GetItemInfo(itemLink)
-				local rColor, gColor, bColor = GetItemQualityColor(itemRarity)
+				local _, _, itemRarity = C_Item.GetItemInfo(itemLink)
+				local rColor, gColor, bColor = C_Item.GetItemQualityColor(itemRarity)
 				local data = {
 					texture = itemTexture,
 					name = itemName,

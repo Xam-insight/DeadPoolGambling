@@ -1,6 +1,6 @@
 if DeadpoolGlobal_Debug then
 
-function Deadpool:Test(nbPlayers)--/run Deadpool:Test(14) /run Deadpool:TestBetPlayers()
+function Deadpool:Test(nbPlayers)--/run Deadpool:Test(14);Deadpool:TestBetPlayers()
 	if not dpFakeCharInfo then
 		hooksecurefunc("getDeadpoolRosterInfo", function()
 			Deadpool:TestAddPlayers(nbPlayers)
