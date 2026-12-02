@@ -1,4 +1,6 @@
-﻿- v1.28.1
+﻿- v1.28.2
+	- TOC for 12.1.7.
+- v1.28.1
 	- Forever support.
 - v1.28
 	- TOC for 12.1.0 and 12.1.5.
